@@ -1,0 +1,957 @@
+{
+  "createdBy": "cBv9rDzGH3baFubAF3FNm5QThZr1",
+  "createdDate": 1767697304160,
+  "data": {
+    "inputs": [],
+    "themeId": false,
+    "title": "test-page",
+    "blocks": [
+      {
+        "@type": "@builder.io/sdk:Element",
+        "@version": 2,
+        "id": "builder-934194d677b6415189a11249985bbd71",
+        "component": {
+          "name": "NavBar",
+          "options": {
+            "contactNumber": "0330 113 1133",
+            "logo": {
+              "url": "/assets/images/hc-logo.webp"
+            },
+            "logoMobile": {
+              "url": "/assets/images/hc-mobile-logo.webp"
+            },
+            "partnerLink": {
+              "label": "Become a Partner",
+              "url": "/"
+            },
+            "links": [
+              {
+                "label": "Our Services",
+                "url": "/services",
+                "children": [
+                  {
+                    "label": "RICS Level 2 Survey",
+                    "url": "/services/level-2-survey"
+                  },
+                  {
+                    "label": "RICS Level 3 Survey",
+                    "url": "/services/level-3-survey"
+                  },
+                  {
+                    "label": "RICS Valuation",
+                    "url": "/services/valuation"
+                  }
+                ]
+              },
+              {
+                "label": "About Us",
+                "url": "/about",
+                "children": [
+                  {
+                    "label": "Our Story",
+                    "url": "/about/story"
+                  },
+                  {
+                    "label": "Our Team",
+                    "url": "/about/team"
+                  },
+                  {
+                    "label": "Careers",
+                    "url": "/about/careers"
+                  }
+                ]
+              },
+              {
+                "label": "Understand Your Property",
+                "url": "/understand-property"
+              },
+              {
+                "label": "Help & Support",
+                "url": "/support",
+                "children": [
+                  {
+                    "label": "FAQs",
+                    "url": "/support/faqs"
+                  },
+                  {
+                    "label": "Contact Us",
+                    "url": "/support/contact"
+                  },
+                  {
+                    "label": "Resources",
+                    "url": "/support/resources"
+                  }
+                ]
+              }
+            ]
+          },
+          "isRSC": null
+        },
+        "responsiveStyles": {
+          "large": {
+            "display": "flex",
+            "flexDirection": "column",
+            "position": "sticky  ",
+            "flexShrink": "0",
+            "boxSizing": "border-box",
+            "marginTop": "0px",
+            "top": "0",
+            "zIndex": "50"
+          }
+        }
+      },
+      {
+        "@type": "@builder.io/sdk:Element",
+        "@version": 2,
+        "id": "builder-2268130b762142aa91c093307fa494b4",
+        "component": {
+          "name": "Core:Section",
+          "options": {
+            "maxWidth": 1200,
+            "lazyLoad": false
+          },
+          "isRSC": null
+        },
+        "children": [
+          {
+            "@type": "@builder.io/sdk:Element",
+            "@version": 2,
+            "id": "builder-46dd3cda94244f9b9024aacf6b955b60",
+            "component": {
+              "name": "Typography",
+              "options": {
+                "variant": "overline",
+                "children": "ABOUT HOUZECHECK",
+                "className": ""
+              },
+              "isRSC": null
+            },
+            "responsiveStyles": {
+              "large": {
+                "display": "flex",
+                "flexDirection": "column",
+                "position": "relative",
+                "flexShrink": "0",
+                "boxSizing": "border-box",
+                "marginTop": "0.5rem",
+                "marginLeft": "auto",
+                "marginRight": "auto",
+                "color": "var(--color-peach-500)"
+              }
+            }
+          },
+          {
+            "@type": "@builder.io/sdk:Element",
+            "@version": 2,
+            "id": "builder-4f441a865bed45d4957bf836fd7f3ac2",
+            "component": {
+              "name": "Typography",
+              "options": {
+                "variant": "h1",
+                "children": "Property surveys, made simple."
+              },
+              "isRSC": null
+            },
+            "responsiveStyles": {
+              "large": {
+                "display": "flex",
+                "flexDirection": "column",
+                "position": "relative",
+                "flexShrink": "0",
+                "boxSizing": "border-box",
+                "marginTop": "3.5rem",
+                "marginLeft": "auto",
+                "marginRight": "auto",
+                "marginBottom": "0.875rem"
+              }
+            }
+          },
+          {
+            "@type": "@builder.io/sdk:Element",
+            "@version": 2,
+            "id": "builder-549787e0b28a4a499e2e31ea6101ad7c",
+            "component": {
+              "name": "Typography",
+              "options": {
+                "variant": "s1",
+                "children": "Since 2018, we've been building the UK's most advanced property survey platform - delivering speed, accuracy and confidence at every step."
+              },
+              "isRSC": null
+            },
+            "responsiveStyles": {
+              "large": {
+                "display": "flex",
+                "flexDirection": "column",
+                "position": "relative",
+                "flexShrink": "0",
+                "boxSizing": "border-box",
+                "marginTop": "20px",
+                "marginLeft": "auto",
+                "marginRight": "auto",
+                "width": "86%",
+                "alignSelf": "center",
+                "textAlign": "center",
+                "color": "var(--color-grey-500)"
+              }
+            }
+          },
+          {
+            "@type": "@builder.io/sdk:Element",
+            "@version": 2,
+            "id": "builder-f7561fcb6ee84705ab10d147fdc7993b",
+            "component": {
+              "name": "Next Image",
+              "options": {
+                "src": "https://cdn.builder.io/api/v1/image/assets%2F41f2922ef1844f6f92575b0ef0ae42b6%2F63ab5decb3744377816330fda413727a",
+                "alt": "Image description",
+                "width": 400,
+                "height": 300,
+                "className": "",
+                "fill": false
+              },
+              "isRSC": null
+            },
+            "responsiveStyles": {
+              "large": {
+                "display": "flex",
+                "flexDirection": "column",
+                "position": "relative",
+                "flexShrink": "0",
+                "boxSizing": "border-box",
+                "marginTop": "0.75rem",
+                "marginLeft": "auto",
+                "marginRight": "auto"
+              }
+            }
+          }
+        ],
+        "responsiveStyles": {
+          "large": {
+            "display": "flex",
+            "flexDirection": "column",
+            "position": "relative",
+            "flexShrink": "0",
+            "boxSizing": "border-box",
+            "marginTop": "0px",
+            "paddingLeft": "20px",
+            "paddingRight": "20px",
+            "paddingTop": "20px",
+            "paddingBottom": "20px",
+            "minHeight": "311px"
+          }
+        }
+      },
+      {
+        "@type": "@builder.io/sdk:Element",
+        "@version": 2,
+        "id": "builder-73df430e0a8c4331968bed97b7def058",
+        "component": {
+          "name": "Icon",
+          "options": {
+            "name": "",
+            "className": "size-5",
+            "strokeWidth": 0
+          },
+          "isRSC": null
+        },
+        "responsiveStyles": {
+          "large": {
+            "display": "flex",
+            "flexDirection": "column",
+            "position": "relative",
+            "flexShrink": "0",
+            "boxSizing": "border-box",
+            "marginTop": "20px"
+          }
+        }
+      },
+      {
+        "@type": "@builder.io/sdk:Element",
+        "@version": 2,
+        "id": "builder-e13392fc99ec40c8ab8ec4c27f23d6e8",
+        "component": {
+          "name": "CustomButton",
+          "options": {
+            "label": "Join as Surveyor",
+            "variant": "primary",
+            "size": "default",
+            "showLabel": true,
+            "showLeadingIcon": true,
+            "showTrailingIcon": true,
+            "disabled": false,
+            "leadingIconName": "",
+            "trailingIconName": "",
+            "icon": {
+              "name": "",
+              "direction": "left",
+              "fallback": "",
+              "strokeWidth": null,
+              "className": "size-5",
+              "size": 5
+            },
+            "leadingIcon": {
+              "name": "MdArrowOutward",
+              "strokeWidth": 0,
+              "fallback": ""
+            }
+          },
+          "isRSC": null
+        },
+        "responsiveStyles": {
+          "large": {
+            "display": "flex",
+            "flexDirection": "column",
+            "position": "relative",
+            "flexShrink": "0",
+            "boxSizing": "border-box",
+            "marginTop": "20px",
+            "alignSelf": "center",
+            "width": "auto"
+          }
+        }
+      },
+      {
+        "@type": "@builder.io/sdk:Element",
+        "@version": 2,
+        "id": "builder-f760c32222d3484fbe63fa26b3952a43",
+        "component": {
+          "name": "AboutUsHero",
+          "options": {
+            "eyebrow": "ABOUT HOUZECHECK",
+            "title": "Property surveys, made simple.",
+            "subtitle": "Since 2018, we've been building the UK's most advanced property survey platform - delivering speed, accuracy and confidence at every step.",
+            "logoList": [
+              {
+                "name": "RICS logo",
+                "url": "https://cdn.builder.io/api/v1/image/assets%2F8b45d942b714482385ebbe227c2edd75%2Fc8de3ce652b743d8ad9a9e63bf6eca01"
+              },
+              {
+                "name": "RICS logo",
+                "url": "https://cdn.builder.io/api/v1/image/assets%2F8b45d942b714482385ebbe227c2edd75%2Fc8de3ce652b743d8ad9a9e63bf6eca01"
+              }
+            ]
+          },
+          "isRSC": null
+        },
+        "responsiveStyles": {
+          "large": {
+            "display": "flex",
+            "flexDirection": "column",
+            "position": "relative",
+            "flexShrink": "0",
+            "boxSizing": "border-box",
+            "marginTop": "0px"
+          }
+        }
+      },
+      {
+        "@type": "@builder.io/sdk:Element",
+        "@version": 2,
+        "id": "builder-81fbfffc162d4aff9ebf91b820adade7",
+        "component": {
+          "name": "AboutUsMarquee",
+          "options": {
+            "row1Cards": [
+              {
+                "eyebrow": "THE BEGINNING",
+                "title": "It started with a question:",
+                "description": "Why is getting a survey so difficult and stressful? The process of securing a survey felt outdated, confusing, and unpredictable. We knew there had to be a better way.",
+                "backgroundColor": "#FDEECA",
+                "backgroundImage": "https://cdn.builder.io/api/v1/image/assets%2F8b45d942b714482385ebbe227c2edd75%2Fdaebcff760ed433c956b95cbe664059a"
+              },
+              {
+                "eyebrow": "THE MISSION",
+                "title": "We rebuilt the survey experience.",
+                "description": "Smart technology, real-time tracking, real-time trackers, and faster turnarounds - all designed to remove stress and uncertainty.",
+                "backgroundColor": "#1F1801",
+                "backgroundImage": "https://cdn.builder.io/api/v1/image/assets%2F8b45d942b714482385ebbe227c2edd75%2Fd8bffdf468874ff995284b7a25b8e3d2"
+              },
+              {
+                "eyebrow": "THE INNOVATION",
+                "title": "Getting a survey shouldn't be difficult.",
+                "description": "Our mission is to make property surveys clearer, faster, and more human. A place where homebuyers get answers, not anxiety - and surveyors get the tools and support they deserve.",
+                "backgroundColor": "#FDEECA",
+                "backgroundImage": "https://cdn.builder.io/api/v1/image/assets%2F8b45d942b714482385ebbe227c2edd75%2Fb65c665fa6894b6fabcf6e600c8c1af3"
+              }
+            ],
+            "row2Cards": [
+              {
+                "backgroundImage": "https://cdn.builder.io/api/v1/image/assets%2F8b45d942b714482385ebbe227c2edd75%2F0dd0b67d8faf4b64a14caddfc704e68f",
+                "videoFile": "https://cdn.builder.io/o/assets%2F8b45d942b714482385ebbe227c2edd75%2Fb2b934045fba4e3d9b69ec3fe9454c04%2Fcompressed?apiKey=8b45d942b714482385ebbe227c2edd75&token=b2b934045fba4e3d9b69ec3fe9454c04&alt=media&optimized=true"
+              },
+              {
+                "eyebrow": "THE TRUST",
+                "title": "People are noticing.",
+                "description": "Thousands trust Houzecheck. Backed by expert RICS surveyors and consistently high-verified reviews.",
+                "backgroundColor": "#FDEECA",
+                "backgroundImage": "https://cdn.builder.io/api/v1/image/assets%2F8b45d942b714482385ebbe227c2edd75%2F4db8781066784841bce9e2f502b005b9",
+                "videoFile": ""
+              },
+              {
+                "eyebrow": "THE IMPACT",
+                "title": "A better way to get a survey.",
+                "description": "Quicker reports. Clearer advice. Less stress. More confidence. Houzecheck is raising the standard for the entire industry.",
+                "backgroundColor": "#1F1801",
+                "backgroundImage": "https://cdn.builder.io/api/v1/image/assets%2F8b45d942b714482385ebbe227c2edd75%2F7c9e35a986c94ac68a17854d42b6ccf1"
+              }
+            ]
+          },
+          "isRSC": null
+        },
+        "responsiveStyles": {
+          "large": {
+            "display": "flex",
+            "flexDirection": "column",
+            "position": "relative",
+            "flexShrink": "0",
+            "boxSizing": "border-box",
+            "marginTop": "20px"
+          }
+        }
+      },
+      {
+        "@type": "@builder.io/sdk:Element",
+        "@version": 2,
+        "id": "builder-cdda69a3851b4a3a828feb5f99328698",
+        "component": {
+          "name": "OurStory",
+          "options": {
+            "eyebrow": "Our story",
+            "title": "From start-up to a leading surveying platform in the UK",
+            "cards": [
+              {
+                "description": "Every year, we’ve continued to scale at pace - 70% Y-O-Y - growing our reach, our impact and our community. It’s proof that the surveying industry is ready for change - and we’re leading it.",
+                "image": "https://cdn.builder.io/api/v1/image/assets%2F8b45d942b714482385ebbe227c2edd75%2Fbca8a6fdfced468fac24513636bbed79",
+                "title": "Growth"
+              },
+              {
+                "description": "Behind Houzecheck is a team of 200 people strong: technology, surveying, operations, sales and customer service. Together, we’re building a community that’s reshaping property surveying.",
+                "image": "https://cdn.builder.io/api/v1/image/assets%2F8b45d942b714482385ebbe227c2edd75%2F4d0e2a59542641148230e8f6b591f08a",
+                "title": "Team"
+              },
+              {
+                "description": "We’re the UK’s leading SaaS surveying AI platform - built to work seamlessly on web, iPad and mobile. Designed for surveyors and homebuyers alike, our technology brings speed, accuracy and confidence to every property transaction. ",
+                "image": "https://cdn.builder.io/api/v1/image/assets%2F8b45d942b714482385ebbe227c2edd75%2Ff7f985519fde4738be4f94ccaff7ff07",
+                "title": "Tech"
+              },
+              {
+                "description": "Backed by leading private equity, we’re solving real-world challenges in the property market. With strong financial support and a future-focused mission, we’re here to scale smarter, faster and further.  ",
+                "image": "https://cdn.builder.io/api/v1/image/assets%2F8b45d942b714482385ebbe227c2edd75%2F3928d59efc7b4131be0053281b3f97fc",
+                "title": "Support"
+              }
+            ]
+          },
+          "isRSC": null
+        },
+        "responsiveStyles": {
+          "large": {
+            "display": "flex",
+            "flexDirection": "column",
+            "position": "relative",
+            "flexShrink": "0",
+            "boxSizing": "border-box",
+            "marginTop": "20px"
+          }
+        }
+      },
+      {
+        "@type": "@builder.io/sdk:Element",
+        "@version": 2,
+        "id": "builder-f8953b47ada246aca651c403b4f475c3",
+        "component": {
+          "name": "HouzecheckExperts",
+          "options": {
+            "eyebrow": "THE TEAM",
+            "title": "Powered by Experts. United by Purpose.",
+            "teamTypes": [
+              {
+                "teamMembers": [
+                  {
+                    "eyebrow": "Board",
+                    "image": "https://cdn.builder.io/api/v1/image/assets%2F8b45d942b714482385ebbe227c2edd75%2Fd095b892c9af4581ba877ba7169a5416",
+                    "name": "Paul Latham",
+                    "title": "Chairman"
+                  },
+                  {
+                    "eyebrow": "Board",
+                    "image": "https://cdn.builder.io/api/v1/image/assets%2F8b45d942b714482385ebbe227c2edd75%2F6ffa1c826b2e46df9990c792cf996ac8",
+                    "name": "Amit Bansal",
+                    "title": "CEO"
+                  },
+                  {
+                    "eyebrow": "Board",
+                    "image": "https://cdn.builder.io/api/v1/image/assets%2F8b45d942b714482385ebbe227c2edd75%2F1a8d2d97427c433aac3d4ce969321933",
+                    "name": "Tom Billings",
+                    "title": "Non-Executive Director"
+                  }
+                ],
+                "teamName": "Board"
+              },
+              {
+                "teamMembers": [
+                  {
+                    "eyebrow": "Leadership",
+                    "image": "https://cdn.builder.io/api/v1/image/assets%2F8b45d942b714482385ebbe227c2edd75%2F17b7bd48135243038fa4d1fd962fec99",
+                    "name": "Richard Sexton",
+                    "title": "Commercial Director"
+                  },
+                  {
+                    "eyebrow": "Leadership",
+                    "image": "https://cdn.builder.io/api/v1/image/assets%2F8b45d942b714482385ebbe227c2edd75%2F711a0a455bb44ad9990046f762913260",
+                    "name": "Klayre Rogers",
+                    "title": "Director of Operations"
+                  },
+                  {
+                    "eyebrow": "Leadership",
+                    "image": "https://cdn.builder.io/api/v1/image/assets%2F8b45d942b714482385ebbe227c2edd75%2F9f36589e60a546fba0094e381935bb62",
+                    "name": "Salman Sadiq",
+                    "title": "Head of Prod. & Tech."
+                  },
+                  {
+                    "eyebrow": "Leadership",
+                    "image": "https://cdn.builder.io/api/v1/image/assets%2F8b45d942b714482385ebbe227c2edd75%2F419a317ee2e84e08a5dd351d09f220c5",
+                    "name": "Kasia Suchacka",
+                    "title": "Head of Finance"
+                  },
+                  {
+                    "eyebrow": "Leadership",
+                    "image": "https://cdn.builder.io/api/v1/image/assets%2F8b45d942b714482385ebbe227c2edd75%2F53388cde3522413a9d6e691a7ac535bc",
+                    "name": "Adrian Hall",
+                    "title": "Surveying Director"
+                  }
+                ],
+                "teamName": "Leadership"
+              },
+              {
+                "teamMembers": [
+                  {
+                    "eyebrow": "Management",
+                    "image": "https://cdn.builder.io/api/v1/image/assets%2F8b45d942b714482385ebbe227c2edd75%2F94899e4e8f934c4c8f7e2dc73d022e8b",
+                    "name": "Daniel Lennox",
+                    "title": "Senior Manager - Sales"
+                  },
+                  {
+                    "eyebrow": "Management",
+                    "image": "https://cdn.builder.io/api/v1/image/assets%2F8b45d942b714482385ebbe227c2edd75%2Fc940ce378338475eb2f4f0de12561e85",
+                    "name": "Michelle Stewart",
+                    "title": "Senior Manager - Operations"
+                  },
+                  {
+                    "eyebrow": "Management",
+                    "image": "https://cdn.builder.io/api/v1/image/assets%2F8b45d942b714482385ebbe227c2edd75%2Fb45a5c060cf64d398f4497e1a0018c48",
+                    "name": "Malcolm Bonner",
+                    "title": "Regional Surveying Director"
+                  },
+                  {
+                    "eyebrow": "Management",
+                    "image": "https://cdn.builder.io/api/v1/image/assets%2F8b45d942b714482385ebbe227c2edd75%2F56a4d08bcfc94ca598beb3734dc03d6c",
+                    "name": "Matthew Lilburne",
+                    "title": "Regional Surveying Director"
+                  },
+                  {
+                    "eyebrow": "Management",
+                    "image": "https://cdn.builder.io/api/v1/image/assets%2F8b45d942b714482385ebbe227c2edd75%2F40d27844ca714926b69525da230dba5a",
+                    "name": "Kay Perry",
+                    "title": "Financial Controller"
+                  }
+                ],
+                "teamName": "Management"
+              }
+            ]
+          },
+          "isRSC": null
+        },
+        "responsiveStyles": {
+          "large": {
+            "display": "flex",
+            "flexDirection": "column",
+            "position": "relative",
+            "flexShrink": "0",
+            "boxSizing": "border-box",
+            "marginTop": "20px"
+          }
+        }
+      },
+      {
+        "@type": "@builder.io/sdk:Element",
+        "@version": 2,
+        "id": "builder-a0f3c07a95214435904330fc5cc8750b",
+        "component": {
+          "name": "MeetPeople",
+          "options": {
+            "eyebrow": "OUR PEOPLE",
+            "title": "A note from our Founder",
+            "subTitle": "Here's a short note from our founder and CEO, Amit Bansal.",
+            "photo": "https://cdn.builder.io/api/v1/image/assets%2F8b45d942b714482385ebbe227c2edd75%2F1bc4e41d151b4c5ba94f6604031ba88b",
+            "paragraph": "<p>Dear Reader,</p><p><br></p><p>I hope this letter finds you well. My name is Amit, and I want to share with you the journey that led me to start Housecheck. It all began with my passion for real estate and a desire to help people make informed decisions about their homes. I noticed that many buyers and sellers were overwhelmed by the complexities of property inspections, and I wanted to create a solution that would simplify the process.</p><p><br></p><p>At Houzecheck, we believe that every home deserves a thorough inspection to ensure its condition is well understood. Our team of dedicated professionals works tirelessly to provide detailed reports that empower our clients. I am proud of the positive impact we’ve made in the community, helping families find their dream homes with confidence.</p><p><br></p><p>Looking ahead, I am excited about the future of Housecheck. We are constantly innovating and expanding our services to meet the evolving needs of our clients. With advancements in technology and a growing team of experts, I am confident that we will continue to lead the way in property inspections.</p><p><br></p><p>Thank you for taking the time to read my story. I invite you to join us on this journey as we strive to make home buying and selling a seamless experience for everyone. Together, we can build a brighter future in real estate.</p><p><br></p><p>Warm Regards,</p>",
+            "signature": "/assets/images/signature.webp",
+            "name": "Amit"
+          },
+          "isRSC": null
+        },
+        "responsiveStyles": {
+          "large": {
+            "display": "flex",
+            "flexDirection": "column",
+            "position": "relative",
+            "flexShrink": "0",
+            "boxSizing": "border-box",
+            "marginTop": "20px"
+          }
+        }
+      },
+      {
+        "@type": "@builder.io/sdk:Element",
+        "@version": 2,
+        "id": "builder-bc4f22b1056447efabe62e161b990553",
+        "component": {
+          "name": "ContactUs",
+          "options": {
+            "eyebrow": "We make surveys simple",
+            "title": "Contact Us",
+            "description": "Unsure which service fits your needs? Houzecheck's experts are available to listen to your requirements and recommend the most suitable survey solutions.",
+            "formFields": [
+              {
+                "name": "query_type",
+                "label": "Query type",
+                "type": "select",
+                "placeholder": "Select your query type?",
+                "required": true,
+                "errorMessage": "Please select a query type",
+                "options": [
+                  {
+                    "value": "new-bookings",
+                    "label": "New Booking"
+                  },
+                  {
+                    "value": "existing-bookings",
+                    "label": "Existing Booking"
+                  },
+                  {
+                    "value": "post-inspection-query",
+                    "label": "Post Inspection Query"
+                  },
+                  {
+                    "value": "customer-service",
+                    "label": "Customer Service"
+                  },
+                  {
+                    "value": "partnerships",
+                    "label": "Partnership Enquiry"
+                  },
+                  {
+                    "value": "other",
+                    "label": "Other"
+                  }
+                ]
+              },
+              {
+                "name": "first_name",
+                "label": "First Name",
+                "type": "text",
+                "placeholder": "First Name",
+                "required": true,
+                "errorMessage": "Please enter your first name"
+              },
+              {
+                "name": "last_name",
+                "label": "Last Name",
+                "type": "text",
+                "placeholder": "Last Name",
+                "required": true,
+                "errorMessage": "Please enter your last name"
+              },
+              {
+                "name": "email",
+                "label": "Email",
+                "type": "email",
+                "placeholder": "Email",
+                "required": true,
+                "errorMessage": "Please enter a valid email address"
+              },
+              {
+                "name": "phone",
+                "label": "Phone",
+                "type": "tel",
+                "placeholder": "Phone",
+                "required": false,
+                "errorMessage": "Please enter a valid phone number"
+              },
+              {
+                "name": "message",
+                "label": "Message",
+                "type": "textarea",
+                "placeholder": "Enter your message",
+                "required": true,
+                "errorMessage": "Please enter your message"
+              }
+            ],
+            "submitButtonLabel": "Send",
+            "successMessage": "Thank you for contacting us! We'll get back to you soon.",
+            "errorMessage": "Something went wrong. Please try again later.",
+            "validationErrorMessage": "Please fill in all required fields correctly."
+          },
+          "isRSC": null
+        },
+        "responsiveStyles": {
+          "large": {
+            "display": "flex",
+            "flexDirection": "column",
+            "position": "relative",
+            "flexShrink": "0",
+            "boxSizing": "border-box",
+            "marginTop": "20px"
+          }
+        }
+      },
+      {
+        "@type": "@builder.io/sdk:Element",
+        "@version": 2,
+        "id": "builder-fa7a0e7f8240411d82817b1c2d41abf5",
+        "component": {
+          "name": "Footer",
+          "options": {
+            "brand": {
+              "logo": "/assets/images/hc-logo-footer.webp",
+              "tagLine": "TEST A Cheaper, Faster and Objective way tosurvey and value residential property"
+            },
+            "officeHours": {
+              "label": "Office Hours",
+              "saturdays": "Saturdays - 9:00AM to 4:00PM",
+              "weekdays": "Monday to Friday - 9:00AM to 5:30PM"
+            },
+            "contactUs": {
+              "label": "Contact Us",
+              "options": [
+                {
+                  "develop": true,
+                  "label": "0330 113 1133",
+                  "production": false,
+                  "staging": false,
+                  "url": "tel:03301131133"
+                },
+                {
+                  "develop": true,
+                  "label": "hello@houzecheck.com",
+                  "production": false,
+                  "staging": false,
+                  "url": "mailto:hello@houzecheck.com"
+                }
+              ]
+            },
+            "linkGroups": [
+              {
+                "group": [
+                  {
+                    "develop": true
+                  }
+                ],
+                "subGroup": [
+                  {
+                    "develop": true,
+                    "label": "Quick Links",
+                    "links": [
+                      {
+                        "develop": true,
+                        "label": "Home Survey",
+                        "production": false,
+                        "staging": false,
+                        "url": "/home-survey"
+                      },
+                      {
+                        "develop": true,
+                        "label": "Building Survey",
+                        "production": false,
+                        "staging": false,
+                        "url": "/building-survey"
+                      },
+                      {
+                        "develop": true,
+                        "label": "Property Valuation",
+                        "production": false,
+                        "staging": false,
+                        "url": "/property-valuation"
+                      },
+                      {
+                        "develop": true,
+                        "label": "Contact us",
+                        "production": false,
+                        "staging": false,
+                        "url": "/contact"
+                      }
+                    ],
+                    "production": false,
+                    "staging": false
+                  },
+                  {
+                    "develop": true,
+                    "label": "Customers",
+                    "links": [
+                      {
+                        "develop": true,
+                        "label": "Book a Surveyor",
+                        "production": false,
+                        "staging": false,
+                        "url": "/book"
+                      }
+                    ],
+                    "production": false,
+                    "staging": false
+                  }
+                ]
+              },
+              {
+                "group": [
+                  {
+                    "develop": true
+                  }
+                ],
+                "subGroup": [
+                  {
+                    "develop": true,
+                    "label": "The Company",
+                    "links": [
+                      {
+                        "develop": true,
+                        "label": "Who we are",
+                        "production": false,
+                        "staging": false,
+                        "url": "/about"
+                      },
+                      {
+                        "develop": true,
+                        "label": "Join as a surveyor",
+                        "production": false,
+                        "staging": false,
+                        "url": "/rics-surveyor"
+                      }
+                    ],
+                    "production": false,
+                    "staging": false
+                  }
+                ]
+              }
+            ],
+            "policyAndTermsLinks": [
+              {
+                "develop": true,
+                "label": "Privacy policy",
+                "production": false,
+                "staging": false,
+                "url": "/privacy"
+              },
+              {
+                "develop": true,
+                "label": "Terms and conditions",
+                "production": false,
+                "staging": false,
+                "url": "/terms"
+              }
+            ],
+            "copyright": "Copyright © 2025 Houzecheck Limited and Houzecheck Surveying Limited.\nHouzecheck Surveying Limited is a wholly owned subsidiary of Houzecheck Limited and is a RICS regulated firm.",
+            "socials": {
+              "handles": [
+                {
+                  "icon": "/assets/images/fb-logo-bw.svg",
+                  "label": "Facebook",
+                  "url": "https://www.facebook.com/HeyItsHouzeCheck/"
+                },
+                {
+                  "icon": "/assets/images/li-logo-bw.svg",
+                  "label": "LinkedIn",
+                  "url": "https://www.linkedin.com/company/houzecheck"
+                },
+                {
+                  "icon": "/assets/images/insta-logo-bw.svg",
+                  "label": "Instagram",
+                  "url": "https://www.instagram.com/houzecheck"
+                }
+              ],
+              "label": "Follow Us"
+            }
+          },
+          "isRSC": null
+        },
+        "responsiveStyles": {
+          "large": {
+            "display": "flex",
+            "flexDirection": "column",
+            "position": "relative",
+            "flexShrink": "0",
+            "boxSizing": "border-box",
+            "marginTop": "0px",
+            "bottom": "0"
+          },
+          "xsmall": {
+            "width": "393px"
+          }
+        }
+      },
+      {
+        "id": "builder-pixel-y0yvo08s8lr",
+        "@type": "@builder.io/sdk:Element",
+        "tagName": "img",
+        "properties": {
+          "src": "https://cdn.builder.io/api/v1/pixel?apiKey=41f2922ef1844f6f92575b0ef0ae42b6",
+          "aria-hidden": "true",
+          "alt": "",
+          "role": "presentation",
+          "width": "0",
+          "height": "0"
+        },
+        "responsiveStyles": {
+          "large": {
+            "height": "0",
+            "width": "0",
+            "display": "block",
+            "opacity": "0",
+            "overflow": "hidden",
+            "pointerEvents": "none"
+          }
+        }
+      }
+    ],
+    "url": "/test-page",
+    "state": {
+      "deviceSize": "large",
+      "location": {
+        "pathname": "/test-page",
+        "path": [
+          "test-page"
+        ],
+        "query": {}
+      }
+    }
+  },
+  "folders": [],
+  "id": "cb8c07dccf534a88997f18c4791b52bc",
+  "lastUpdated": 1768841865807,
+  "lastUpdatedBy": "cBv9rDzGH3baFubAF3FNm5QThZr1",
+  "meta": {
+    "breakpoints": {
+      "medium": 1727,
+      "small": 767,
+      "xsmall": 392
+    },
+    "hasAutosaves": false,
+    "hasLinks": false,
+    "kind": "page",
+    "lastPreviewUrl": "http://localhost:3000/test-page?model=page&builder.space=41f2922ef1844f6f92575b0ef0ae42b6&builder.user.permissions=read%2Ccreate%2Cpublish%2CeditCode%2CeditDesigns%2Cadmin%2CeditLayouts%2CeditLayers%2CeditContentPriority%2CeditFolders%2CeditProjects%2CmodifyMcpServers%2CmodifyWorkflowIntegrations%2CmodifyProjectSettings%2CconnectCodeRepository%2CcreateProjects%2CindexDesignSystems%2CsendPullRequests&builder.user.role.name=Admin&builder.user.role.id=admin&builder.cachebust=true&builder.preview=page&builder.noCache=true&builder.allowTextEdit=true&__builder_editing__=true&builder.overrides.page=cb8c07dccf534a88997f18c4791b52bc&builder.overrides.cb8c07dccf534a88997f18c4791b52bc=cb8c07dccf534a88997f18c4791b52bc&builder.overrides.page:/test-page=cb8c07dccf534a88997f18c4791b52bc&builder.options.locale=Default"
+  },
+  "modelId": "083a4d4a24bf48deae69bfd3c22d1e8e",
+  "name": "test-page",
+  "published": "published",
+  "query": [
+    {
+      "@type": "@builder.io/core:Query",
+      "operator": "is",
+      "property": "urlPath",
+      "value": "/test-page"
+    }
+  ],
+  "testRatio": 1,
+  "variations": {},
+  "firstPublished": 1767697973982,
+  "screenshot": "https://cdn.builder.io/api/v1/image/assets%2F41f2922ef1844f6f92575b0ef0ae42b6%2F10110233cb5e467aa860c669b63ffe66",
+  "rev": "4z69nmzrxiu"
+}
